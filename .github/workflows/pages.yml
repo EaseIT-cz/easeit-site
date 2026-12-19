@@ -29,6 +29,7 @@ jobs:
           cp index.html 404.html "$RUNNER_TEMP/site/"
           cp -R assets "$RUNNER_TEMP/site/assets"
           cp CNAME "$RUNNER_TEMP/site/"
+          cp -R .well-known "$RUNNER_TEMP/site/.well-known"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/site

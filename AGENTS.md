@@ -17,4 +17,4 @@ Do not load all context by default. `.context/` is intentionally ignored by Git 
 - Use the locally vendored Pico CSS 2.1.1 framework, with custom styles in assets/site.css. Preserve its license.
 - No build step or runtime dependencies. All site assets must work on a basic static host and under a subdirectory.
 - Before finishing, check local links/assets, HTML structure, responsive layout when a browser is available, and `git diff --check`.
-- Publish only index.html and assets/. Never expose .context/, .git/, or repository instructions on a public host.
+- Publish only index.html, 404.html, assets/, and CNAME. Never expose .context/, .git/, or repository instructions on a public host.
